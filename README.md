@@ -100,4 +100,4 @@ workflow_platform/
 
 ---
 
-**Built by Om Patel — BTech IT, 6th Semester Mini Project**
+**Built by Pushpraj Mahida — BTech IT, 6th Semester Mini Project**
